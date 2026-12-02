@@ -1,7 +1,6 @@
 %option noyywrap
 %option never-interactive
 %option yylineno
-%option stack
 
 %{
 #include <stdio.h>
@@ -11,4 +10,100 @@
 //состояния и шаблоны для лексем будут тут
 %%
   
-//правила обычные
+// -~-~-~-~-~-~-~-~-~-~-~-~-~-~ OPERATORS -~-~-~-~-~-~-~-~-~-~-~-~-~-~ //
+"+"                 {}
+"-"                 {}
+"*"                 {}
+"/"                 {}
+"//"                {}
+"**"                {}
+">"                 {}
+">="                {}
+"<"                 {}
+"<="                {}
+"="                 {}
+"<>"                {}
+"=="                {}
+"=/="               {}
+":="                {}
+":-"                {}
+""                  {/*тут должна быть qoute но я пока не понимаю это ' или ` */}
+""" {}
+
+
+
+// -~-~-~-~-~-~-~-~-~-~-~-~-~-~ KEYWORDS -~-~-~-~-~-~-~-~-~-~-~-~-~-~ //
+"ACTIVATE"          {}
+"AFTER"             {}
+"AND"               {}
+"ARRAY"             {}
+"AT"                {}
+"BEFORE"            {}
+"BEGIN"             {}
+"BOOLEAN"           {}
+"CHARACTER"         {}
+"CLASS"             {}
+"COMMENT"           {}
+"DELAY"             {}
+"DO"                {}
+"ELSE"              {}
+"END"               {}
+"EQ"                {}
+"EQV"               {}
+"EXTERNAL"          {}
+"FALSE"             {}
+"FOR"               {}
+"GE"                {}
+"GO"                {}
+"GOTO"              {}
+"GT"                {}
+"HIDDEN"            {}
+"IF"                {}
+"IMP"               {}
+"IN"                {}
+"INNER"             {}
+"INSPECT"           {}
+"INTEGER"           {}
+"IS"                {}
+"LABEL"             {}
+"LE"                {}
+"LONG"              {}
+"LT"                {}
+"NAME"              {}
+"NE"                {}
+"NEW"               {}
+"NONE"              {}
+"NOT"               {}
+"NOTEXT"            {}
+"OR"                {}
+"OTHERWISE"         {}
+"PRIOR"             {}
+"PROCEDURE"         {}
+"PROTECTED"         {}
+"QUA"               {}
+"REACTIVATE"        {}
+"REAL"              {}
+"REF"               {}
+"SHORT"             {}
+"STEP"              {}
+"SWITCH"            {}
+"TEXT"              {}
+"THEN"              {}
+"THIS"              {}
+"TO"                {}
+"TRUE"              {}
+"UNTIL"             {}
+"VALUE"             {}
+"VIRTUAL"           {}
+"WHEN"              {}
+"WHILE"             {}
+
+
+
+// -~-~-~-~-~-~-~-~-~-~-~-~-~-~ PUNCTUATION -~-~-~-~-~-~-~-~-~-~-~-~-~-~ //
+
+
+
+%%
+
+//функции для работы лексера
